@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>专属网页</title>
+    <style>
+        /* 网页背景为紫色渐变 */
+        body {
+            height: 100vh;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #7b2ff7, #f107a3);
+            font-family: 'Arial', sans-serif;
+        }
+
+        /* 文字样式 */
+        h1 {
+            color: #fff;
+            font-size: 3em;
+            text-align: center;
+            text-shadow: 
+                0 0 5px #fff,
+                0 0 10px #fff,
+                0 0 20px #ff00de,
+                0 0 30px #ff00de,
+                0 0 40px #ff00de,
+                0 0 55px #ff00de,
+                0 0 75px #ff00de;
+            animation: glow 1.5s infinite alternate;
+        }
+
+        /* 发光动画 */
+        @keyframes glow {
+            from {
+                text-shadow: 
+                    0 0 5px #fff,
+                    0 0 10px #fff,
+                    0 0 20px #ff00de,
+                    0 0 30px #ff00de,
+                    0 0 40px #ff00de,
+                    0 0 55px #ff00de,
+                    0 0 75px #ff00de;
+            }
+            to {
+                text-shadow: 
+                    0 0 10px #fff,
+                    0 0 20px #fff,
+                    0 0 30px #ff00de,
+                    0 0 40px #ff00de,
+                    0 0 50px #ff00de,
+                    0 0 65px #ff00de,
+                    0 0 85px #ff00de;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>某人为李洋倾心制作的网页</h1>
+</body>
+</html>
